@@ -1,0 +1,2 @@
+streamlit==1.37.1
+streamlit-javascript==0.1.5
